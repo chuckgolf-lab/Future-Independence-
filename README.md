@@ -1,0 +1,1 @@
+the evolution of long-term care into future independence. Bringing planning with a new generation of tools to a new generation of individuals and families who will be needing this valuable service. Planning before the care, crisis strikes will preserve wealth, control, and legacy.
